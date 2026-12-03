@@ -147,6 +147,27 @@ footer a { color: #f0c24b; }
   th, td { padding: 6px; font-size: 0.95em; }
   #indicator { padding: 0 22px 6px; }
 }
+.logo {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  line-height: 0;
+}
+.logo img {
+  height: 56px;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+  .logo img { height: 44px; }
+  nav { padding-left: 84px; }
+  #indicator { padding-left: 84px; }
+}
 details {
   background: #fff;
   border: 1px solid #c9d3c0;
