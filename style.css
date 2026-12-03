@@ -36,19 +36,19 @@ nav a {
 }
 nav a:hover { background: #3f7a4d; }
 nav strong {
-   #menu {
+  order: 2;
+  margin-left: auto;
+  color: #f0c24b;
+  font-size: 1.2em;
+}
+#menu {
   order: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 4px;
 }
-nav strong { order: 2; }
 #menu-toggle { display: none; }
-  margin-left: auto;      /* pushes the name to the far right */
-  color: #f0c24b;
-  font-size: 1.2em;
-}
 
 /* Hide the plain lines (hr) because the colored bars replace them. */
 header hr, footer hr { display: none; }
@@ -147,3 +147,29 @@ footer a { color: #f0c24b; }
   th, td { padding: 6px; font-size: 0.95em; }
   #indicator { padding: 0 22px 6px; }
 }
+details {
+  background: #fff;
+  border: 1px solid #c9d3c0;
+  border-left: 4px solid #d9a521;
+  border-radius: 6px;
+}
+.action { margin-bottom: 12px; }
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+";
+  font-size: 1.5em;
+  color: #d9a521;
+}
+details[open] summary::after { content: "\2212"; }
+summary:hover { background: #fbf1cf; }
+summary h2 { margin: 0; border: none; padding: 0; font-size: 1.2em; }
+.details-body { padding: 0 16px 16px; }
+.details-body h3 { margin: 12px 0 4px; font-size: 1.05em; }
