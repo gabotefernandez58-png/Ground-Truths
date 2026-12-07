@@ -204,9 +204,11 @@ article {
   margin-bottom: 40px;
   box-shadow: 0 6px 18px rgba(47, 93, 58, 0.15);
 }
-article:nth-of-type(1) { top: 120px; background: #ffffff; }
-article:nth-of-type(2) { top: 140px; background: #fffaf0; }
+article:nth-of-type(1) { top: 120px; background: #fde8ba; }
+article:nth-of-type(2) { top: 140px; background: #d5e6d0; }
 article:nth-of-type(3) { top: 160px; background: #f1f8e6; }
+article:nth-of-type(4) { top: 180px; background: #fff7e6; }
+
 
 html { scroll-behavior: smooth; }
 nav a { transition: background 0.2s; }
@@ -227,9 +229,9 @@ article a {
 }
 article a:hover { background: #d9a521; color: #222; }
 .reveal {
-  opacity: 0;
+  opacity: 0.2;
   transform: translateY(24px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition: opacity 0.5s ease, transform 0.6s ease;
 }
 .reveal.show { opacity: 1; transform: none; }
 
@@ -295,8 +297,6 @@ nav a.current { background: #3f7a4d; }
 }
 
   
-article:nth-of-type(4) { top: 180px; background: #fff7e6; }
-
 .card-toggle {
   display: none;
   background: none;
