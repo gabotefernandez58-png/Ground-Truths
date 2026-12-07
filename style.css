@@ -251,9 +251,9 @@ article a {
 article a:hover { background: #d9a521; color: #222; }
 
 .reveal {
-  opacity: 0;
+  opacity: 0.2;
   transform: translateY(24px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition: opacity 0.5s ease, transform 0.6s ease;
 }
 .reveal.show { opacity: 1; transform: none; }
 
