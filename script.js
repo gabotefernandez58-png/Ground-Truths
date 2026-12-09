@@ -145,3 +145,9 @@ if (cycleStages.length && cyclePrev && cycleNext) {
   });
   showCycle();
 }
+/* Flip cards */
+document.querySelectorAll(".flip-card").forEach(function (card) {
+  card.addEventListener("click", function () {
+    card.classList.toggle("flipped");
+  });
+});
