@@ -580,3 +580,23 @@ nav a.current { background: #3f7a4d; }
   }
   .flip-back { font-size: 0.8em; }
 }
+/* SUSTAINABILITY PRACTICE FIX MOBILE*/
+@media (max-width: 700px) {
+  .practice-buttons { gap: 10px; margin: 16px 0; }
+  .practice-btn {
+    min-height: 84px;
+    padding: 8px 6px;
+    gap: 4px;
+    font-size: 0.9em;
+    line-height: 1.25;
+    border-radius: 10px;
+  }
+  .practice-icon { font-size: 24px; }
+  .practice-btn.active .practice-icon { transform: scale(1.1); }
+  .practice-btn:last-child { min-height: 70px; }
+  .practice-panels { margin-top: 16px; scroll-margin-top: 130px; }
+  .practice-panel { padding: 16px; }
+  .practice-panel h3 { font-size: 1.1em; }
+  .practice-panel p { font-size: 0.95em; line-height: 1.6; margin-bottom: 0; }
+  #back-to-top { width: 40px; height: 40px; right: 12px; bottom: 12px; font-size: 1.2em; }
+}
