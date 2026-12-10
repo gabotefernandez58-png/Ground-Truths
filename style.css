@@ -447,3 +447,120 @@ nav a.current { background: #3f7a4d; }
 .flip-front { background: #2f5d3a; color: #f0c24b; font-weight: bold; }
 .flip-back { background: #fff; color: #222; font-size: 0.95em; transform: rotateY(180deg); }
 .flip-card:hover .flip-front { background: #3f7a4d; }
+
+
+/* ============================= */
+/* SUSTAINABILITY PRACTICES      */
+/* ============================= */
+
+.sustainability-practices {
+    margin-top: 40px;
+}
+
+.practice-buttons {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.practice-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 130px;
+    padding: 15px 10px;
+
+    background-color: white;
+    color: #2f5d3a;
+    border: 2px solid #d9a521;
+    border-radius: 12px;
+
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.practice-btn:hover {
+    background-color: #f4f7ef;
+    transform: translateY(-3px);
+}
+
+.practice-btn.active {
+    background-color: #2f5d3a;
+    color: white;
+    border: 2px solid #d9a521;
+}
+
+.practice-icon {
+    display: block;
+    font-size: 30px;
+    transition: transform 0.3s ease;
+}
+
+.practice-btn.active .practice-icon {
+    transform: translateY(-7px) scale(1.15);
+}
+
+/* INFORMATION PANELS */
+
+.practice-panels {
+    margin-top: 25px;
+}
+
+.practice-panel {
+    display: none;
+    padding: 25px;
+
+    background-color: white;
+    border: 2px solid #d9a521;
+    border-radius: 12px;
+}
+
+.practice-panel.active {
+    display: block;
+    animation: practiceFadeIn 0.4s ease;
+}
+
+.practice-panel h3 {
+    color: #2f5d3a;
+    margin-top: 0;
+}
+
+.practice-panel p {
+    line-height: 1.7;
+}
+
+/* PANEL FADE ANIMATION */
+
+@keyframes practiceFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+    .practice-buttons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .practice-btn:last-child {
+        grid-column: 1 / -1;
+    }
+}

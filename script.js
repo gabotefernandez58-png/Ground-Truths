@@ -151,3 +151,41 @@ document.querySelectorAll(".flip-card").forEach(function (card) {
     card.classList.toggle("flipped");
   });
 });
+
+
+/* SUSTAINABILITY PRACTICE BUTTONS */
+
+document.querySelectorAll(".sustainability-practices").forEach(function (section) {
+
+    const buttons = section.querySelectorAll(".practice-btn");
+    const panels = section.querySelectorAll(".practice-panel");
+
+    if (!buttons.length || !panels.length) {
+        return;
+    }
+
+    buttons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const selectedPractice = button.dataset.practice;
+
+            /* Update selected button */
+            buttons.forEach(function (item) {
+                item.classList.toggle("active", item === button);
+            });
+
+            /* Show the matching information panel */
+            panels.forEach(function (panel) {
+                panel.classList.toggle(
+                    "active",
+                    panel.dataset.panel === selectedPractice
+                );
+            });
+
+        });
+
+    });
+
+});
+
