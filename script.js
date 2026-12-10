@@ -156,36 +156,27 @@ document.querySelectorAll(".flip-card").forEach(function (card) {
 /* SUSTAINABILITY PRACTICE BUTTONS */
 
 document.querySelectorAll(".sustainability-practices").forEach(function (section) {
+  var buttons = section.querySelectorAll(".practice-btn");
+  var panels = section.querySelectorAll(".practice-panel");
+  var panelBox = section.querySelector(".practice-panels");
 
-    const buttons = section.querySelectorAll(".practice-btn");
-    const panels = section.querySelectorAll(".practice-panel");
+  if (!buttons.length || !panels.length) { return; }
 
-    if (!buttons.length || !panels.length) {
-        return;
-    }
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var selectedPractice = button.dataset.practice;
 
-    buttons.forEach(function (button) {
+      buttons.forEach(function (item) {
+        item.classList.toggle("active", item === button);
+      });
 
-        button.addEventListener("click", function () {
+      panels.forEach(function (panel) {
+        panel.classList.toggle("active", panel.dataset.panel === selectedPractice);
+      });
 
-            const selectedPractice = button.dataset.practice;
-
-            /* Update selected button */
-            buttons.forEach(function (item) {
-                item.classList.toggle("active", item === button);
-            });
-
-            /* Show the matching information panel */
-            panels.forEach(function (panel) {
-                panel.classList.toggle(
-                    "active",
-                    panel.dataset.panel === selectedPractice
-                );
-            });
-
-        });
-
+      if (panelBox && window.matchMedia("(max-width: 700px)").matches) {
+        panelBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
     });
-
+  });
 });
-
